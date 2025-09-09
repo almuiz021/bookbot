@@ -1,2 +1,3 @@
 # bookbot
-Command Line Application for Python to Analyze Books Data
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
